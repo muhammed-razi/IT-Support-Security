@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Muhammed Razi Nalakath</title>
+<title>Muhammed Razi Nalakath | IT Support &amp; Security Engineer</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
 /* Layout concept: a network-operations-desk portfolio. Hero with a scanned portrait, then live-feeling
@@ -307,51 +307,81 @@ footer{border-top:1px solid var(--line);padding-block:2rem 5.5rem}
 }
 </style>
 <style>img{max-width:100%}[hidden]{display:none!important}
-
-/* ===== RAZI.SYS boot screen ===== */
-#boot{position:fixed;inset:0;z-index:300;background:#050a14;display:grid;place-items:center;color:#e7ecf5;font-family:var(--mono);animation:bootout .6s 1.6s forwards}
+/* ===== UPGRADE LAYER: aurora, scroll-colour, glass, 3D, cursor, AI ===== */
+:root{--h:20}
+.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.aurora i{position:absolute;width:60vmax;height:60vmax;border-radius:50%;filter:blur(100px);opacity:.2;background:hsl(var(--h) 90% 55%);animation:drift 24s ease-in-out infinite alternate;will-change:transform}
+.aurora i:nth-child(1){left:-15vmax;top:-10vmax}
+.aurora i:nth-child(2){right:-20vmax;top:30vh;background:hsl(calc(var(--h) + 70) 90% 55%);animation-duration:30s;animation-delay:-8s}
+.aurora i:nth-child(3){left:20vw;bottom:-30vmax;background:hsl(calc(var(--h) - 60) 90% 55%);animation-duration:36s}
+:root[data-theme=dark] .aurora i{opacity:.34}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .aurora i{opacity:.34}}
+@keyframes drift{to{transform:translate(12vw,10vh) scale(1.25) rotate(40deg)}}
+.grain{position:fixed;inset:0;z-index:35;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+#nn{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.75}
+.card,.job,.sheet,.step,.diagram,.map,form,.trips{background:color-mix(in srgb,var(--surface) 62%,transparent)!important;backdrop-filter:blur(16px) saturate(1.5);-webkit-backdrop-filter:blur(16px) saturate(1.5)}
+#expertise,#fleet,#contact{background:color-mix(in srgb,var(--surface-2) 40%,transparent)!important}
+.card,.job,.step{transition:transform .25s ease-out,border-color .3s,box-shadow .3s;will-change:transform}
+.card:hover,.job:hover,.step:hover{border-color:var(--accent);box-shadow:0 24px 60px -24px var(--accent)}
+h1 .l{background:linear-gradient(100deg,var(--ink) 15%,var(--accent) 45%,var(--accent-2) 60%,var(--ink) 90%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:shine 7s linear infinite}
+h1 .dot{-webkit-text-fill-color:var(--accent)}
+.btn.primary{background:linear-gradient(110deg,var(--accent),var(--accent-2),var(--accent));background-size:220% 100%;animation:shine 5s linear infinite;box-shadow:0 10px 30px -10px var(--accent)}
+@keyframes shine{to{background-position:-220% 0}}
+h2{background:linear-gradient(90deg,var(--ink),var(--ink));-webkit-background-clip:text;background-clip:text}
+.label{text-shadow:0 0 22px var(--accent)}
+.btn{will-change:transform}
+h2.rv,h2.pre,.label.pre,.sec-sub.pre{opacity:1!important;transform:none!important;filter:none!important;clip-path:none!important;transition:none!important;animation:none!important}
+/* boot */
+#boot{position:fixed;inset:0;z-index:300;background:#050a14;display:grid;place-items:center;color:#e7ecf5;font-family:var(--mono);animation:bootout .6s 1.5s forwards}
 #boot .bt{display:grid;gap:.9rem;width:min(320px,80vw)}
 #boot b{font:700 2rem var(--display);letter-spacing:-.02em}#boot b span{color:#ff8a3d}
 #boot em{font-style:normal;font-size:.78rem;color:#92a0b8}
 #boot i{height:3px;background:#1f2d47;border-radius:3px;overflow:hidden;position:relative}
-#boot i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#ff8a3d,#ec4899,#8b5cf6);transform-origin:left;animation:bootfill 1.5s cubic-bezier(.6,0,.2,1) forwards}
-@keyframes bootfill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+#boot i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#ff8a3d,#ec4899,#8b5cf6);transform-origin:left;animation:fill 1.4s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes bootout{to{opacity:0;visibility:hidden}}
-@media(prefers-reduced-motion:reduce){#boot{animation-duration:.01s;animation-delay:.3s}#boot i::after{animation:none}}
-/* ===== Razi AI assistant ===== */
-.orb{width:26px;height:26px;border-radius:50%;flex:none;background:conic-gradient(from 0deg,var(--accent),var(--accent-2),#8b5cf6,#06b6d4,var(--accent));animation:aispin 4s linear infinite;box-shadow:0 0 18px var(--glow);position:relative}
+/* cursor */
+.cur,.cur-r{position:fixed;left:0;top:0;pointer-events:none;z-index:250;border-radius:50%;opacity:0}
+.cur{width:7px;height:7px;margin:-3.5px;background:var(--accent)}
+.cur-r{width:36px;height:36px;margin:-18px;border:1.5px solid var(--accent);transition:width .25s,height .25s,margin .25s,background .25s,opacity .3s}
+.cur-r.big{width:68px;height:68px;margin:-34px;background:var(--glow)}
+body.cur-on .cur,body.cur-on .cur-r{opacity:1}
+/* AI */
+.orb{width:26px;height:26px;border-radius:50%;flex:none;background:conic-gradient(from 0deg,var(--accent),var(--accent-2),#8b5cf6,#06b6d4,var(--accent));animation:spin 4s linear infinite;box-shadow:0 0 18px var(--accent);position:relative}
 .orb::after{content:"";position:absolute;inset:5px;border-radius:50%;background:var(--surface)}
-@keyframes aispin{to{transform:rotate(360deg)}}
-.ai-fab{position:fixed;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;display:flex;align-items:center;gap:.6rem;padding:.6rem 1.1rem .6rem .7rem;border-radius:999px;border:1px solid var(--accent);background:var(--surface);color:var(--ink);font:600 .92rem var(--body);cursor:pointer;box-shadow:var(--shadow);transition:transform .2s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ai-fab{position:fixed;left:max(16px,env(safe-area-inset-left,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:60;display:flex;align-items:center;gap:.6rem;padding:.6rem 1.1rem .6rem .7rem;border-radius:999px;border:1px solid var(--accent);background:color-mix(in srgb,var(--surface) 85%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--ink);font:600 .92rem var(--body);cursor:pointer;box-shadow:0 14px 40px -12px var(--accent);transition:transform .2s}
 .ai-fab:hover{transform:translateY(-3px)}
-.ai{position:fixed;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(72px + env(safe-area-inset-bottom,0px));width:min(420px,calc(100vw - 32px));height:min(600px,calc(100dvh - 150px));z-index:61;display:flex;flex-direction:column;border-radius:22px;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow),0 0 0 1px var(--glow);opacity:0;visibility:hidden;transform:translateY(20px) scale(.96);transform-origin:bottom left;transition:opacity .25s,transform .3s cubic-bezier(.2,.8,.2,1),visibility .3s;overflow:hidden}
+.ai{position:fixed;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(72px + env(safe-area-inset-bottom,0px));width:min(410px,calc(100vw - 32px));height:min(580px,calc(100dvh - 150px));z-index:61;display:flex;flex-direction:column;border-radius:22px;border:1px solid var(--line);background:color-mix(in srgb,var(--surface) 90%,transparent);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);box-shadow:0 30px 80px -20px var(--accent);opacity:0;visibility:hidden;transform:translateY(20px) scale(.96);transform-origin:bottom left;transition:opacity .25s,transform .3s cubic-bezier(.2,.8,.2,1),visibility .3s;overflow:hidden}
 .ai.open{opacity:1;visibility:visible;transform:none}
 .ai-h{display:flex;align-items:center;gap:.7rem;padding:.9rem 1rem;border-bottom:1px solid var(--line)}
 .ai-h div{flex:1;line-height:1.2}.ai-h b{font-family:var(--display)}.ai-h small{display:block;color:var(--muted);font-size:.72rem}
 .ai-h button{background:none;border:0;color:var(--muted);font-size:1rem;cursor:pointer;padding:.4rem}
-.ai-b{flex:1;overflow:auto;padding:1rem;display:flex;flex-direction:column;gap:.7rem;overscroll-behavior:contain}
-.ai-m{max-width:90%;padding:.65rem .9rem;border-radius:14px;font-size:.9rem;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere;animation:rise .3s ease-out}
+.ai-b{flex:1;overflow:auto;padding:1rem;display:flex;flex-direction:column;gap:.7rem}
+.ai-m{max-width:88%;padding:.65rem .9rem;border-radius:14px;font-size:.92rem;line-height:1.5;white-space:pre-wrap;animation:rise .3s ease-out}
 .ai-m.bot{background:var(--surface-2);border:1px solid var(--line);border-bottom-left-radius:4px}
 .ai-m.me{align-self:flex-end;background:var(--accent);color:var(--on-accent);border-bottom-right-radius:4px}
 .ai-m.dots::after{content:"●●●";letter-spacing:3px;font-size:.6rem;animation:blink 1s steps(1) infinite}
-.ai-c{display:flex;gap:.4rem;flex-wrap:wrap;padding:0 1rem .6rem;max-height:96px;overflow:auto}
+.ai-c{display:flex;gap:.4rem;flex-wrap:wrap;padding:0 1rem .6rem}
 .ai-c button{font:.76rem var(--mono);padding:.3rem .6rem;border-radius:999px;border:1px solid var(--line);background:var(--surface-2);color:var(--muted);cursor:pointer}
 .ai-c button:hover{border-color:var(--accent);color:var(--ink)}
 .ai-f{display:flex;gap:.5rem;padding:.7rem;border-top:1px solid var(--line)}
 .ai-f input{flex:1;min-width:0;padding:.7rem .9rem;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:16px}
 .ai-f button{width:44px;border-radius:12px;border:0;background:var(--accent);color:var(--on-accent);cursor:pointer;font-size:1rem}
 @media(max-width:520px){.ai-fab span:last-child{display:none}.ai-fab{padding:.6rem}}
-@media(prefers-reduced-motion:reduce){.orb{animation:none}}
+@media(prefers-reduced-motion:reduce){.aurora i,.orb,h1 .l,.btn.primary{animation:none}#boot{animation-duration:.01s;animation-delay:.2s}}
 </style>
 </head>
 <body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div><div class="grain" aria-hidden="true"></div>
 <div id="boot" aria-hidden="true"><div class="bt"><b>RAZI<span>.</span>SYS</b><em>booting secure environment <span id="bp">0</span>%</em><i></i></div></div>
+<div class="cur" aria-hidden="true"></div><div class="cur-r" aria-hidden="true"></div>
 <button class="ai-fab" id="aiBtn" type="button" aria-expanded="false" aria-controls="ai"><span class="orb"></span><span>Ask my AI</span></button>
 <div class="ai" id="ai" role="dialog" aria-label="Razi AI assistant">
-  <div class="ai-h"><span class="orb"></span><div><b>Razi AI</b><small>Networking questions, IT problems, and all about Razi</small></div><button id="aiX" type="button" aria-label="Close">✕</button></div>
+  <div class="ai-h"><span class="orb"></span><div><b>Razi AI</b><small>Ask about my work, or describe an IT problem</small></div><button id="aiX" type="button" aria-label="Close">✕</button></div>
   <div class="ai-b" id="aiLog" aria-live="polite"></div>
   <div class="ai-c" id="aiChips"></div>
-  <div class="ai-f"><input id="aiIn" placeholder="Ask about networking or Razi..." autocomplete="off" aria-label="Your question"><button id="aiGo" type="button" aria-label="Send">➤</button></div>
+  <div class="ai-f"><input id="aiIn" placeholder="Ask anything…" autocomplete="off" aria-label="Your question"><button id="aiGo" type="button" aria-label="Send">➤</button></div>
 </div>
 
 
@@ -406,6 +436,7 @@ footer{border-top:1px solid var(--line);padding-block:2rem 5.5rem}
 
 <main id="top">
 <section class="hero" id="hero" style="padding-block-start:clamp(2.5rem,6vw,5rem)">
+  <canvas id="nn" aria-hidden="true"></canvas>
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <p class="eyebrow"><span class="pulse"></span>Open to new IT &amp; security roles</p>
@@ -843,121 +874,111 @@ footer{border-top:1px solid var(--line);padding-block:2rem 5.5rem}
 </script>
 
 <script>
-/* Razi AI: built-in networking knowledge + about Razi + subnet calculator + port lookup. Optional real-AI hook: window.RAZI_AI_ENDPOINT */
 (function(){
-var $=function(s){return document.querySelector(s)},R=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var R=matchMedia('(prefers-reduced-motion: reduce)').matches, root=document.documentElement;
+var $=function(s){return document.querySelector(s)}, $$=function(s){return [].slice.call(document.querySelectorAll(s))};
+var fine=matchMedia('(hover: hover) and (pointer: fine)').matches;
+function dark(){var t=root.getAttribute('data-theme');return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
+
+/* boot counter */
+var bp=$('#bp'),b0=performance.now();(function c(n){var v=Math.min(100,Math.round((n-b0)/14));bp.textContent=v;if(v<100)requestAnimationFrame(c)})(b0);
+
+/* scroll-driven colour: whole palette shifts hue as you scroll */
+var hue=20,pend=false,lastY=scrollY,tr=$('#track'),rate=1;
+function paint(){pend=false;
+  var h=root.scrollHeight-innerHeight,p=h>0?scrollY/h:0;hue=Math.round(18+p*300);
+  var d=dark(),g=hue>45&&hue<185,s=root.style;
+  s.setProperty('--h',hue);
+  s.setProperty('--accent',d?'hsl('+hue+' 95% 62%)':'hsl('+hue+' 85% '+(g?30:42)+'%)');
+  s.setProperty('--accent-2','hsl('+(hue+25)+' 95% '+(d?70:g?38:50)+'%)');
+  s.setProperty('--glow','hsl('+hue+' 95% 55% / .2)');
+  s.setProperty('--on-accent',d?'#071018':'#fff');
+  if(!R){var pt=$('#portrait');if(pt)pt.style.translate='0 '+Math.min(scrollY,900)*.07+'px';
+    var a=tr&&tr.getAnimations&&tr.getAnimations()[0];if(a){rate=Math.max(rate,1+Math.min(Math.abs(scrollY-lastY)/5,9));a.playbackRate=rate}}
+  lastY=scrollY;
+}
+addEventListener('scroll',function(){if(!pend){pend=true;requestAnimationFrame(paint)}},{passive:true});
+$('#theme').addEventListener('click',function(){setTimeout(paint,30)});
+setInterval(function(){if(rate>1.02){rate=1+(rate-1)*.85;var a=tr&&tr.getAnimations&&tr.getAnimations()[0];if(a)a.playbackRate=rate}},90);
+paint();
+
+/* custom cursor, magnetic buttons, 3D tilt */
+if(fine&&!R){
+  var cu=$('.cur'),cr=$('.cur-r'),mx=0,my=0,rx=0,ry=0;
+  addEventListener('pointermove',function(e){mx=e.clientX;my=e.clientY;document.body.classList.add('cur-on');cu.style.transform='translate('+mx+'px,'+my+'px)'});
+  (function l(){rx+=(mx-rx)*.16;ry+=(my-ry)*.16;cr.style.transform='translate('+rx+'px,'+ry+'px)';requestAnimationFrame(l)})();
+  document.addEventListener('pointerover',function(e){cr.classList.toggle('big',!!e.target.closest('a,button,.card,input,select,textarea'))});
+  $$('.btn,.ai-fab,.icon-btn').forEach(function(b){
+    b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+(e.clientX-r.left-r.width/2)*.25+'px,'+(e.clientY-r.top-r.height/2)*.35+'px)'});
+    b.addEventListener('pointerleave',function(){b.style.transform=''});
+  });
+  $$('.card,.job,.step').forEach(function(c){
+    c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='perspective(800px) rotateX('+(-y*9)+'deg) rotateY('+(x*9)+'deg) translateY(-4px)'});
+    c.addEventListener('pointerleave',function(){c.style.transform=''});
+  });
+}
+
+/* neural network canvas in hero */
+var cv=$('#nn'),cx=cv.getContext('2d'),W,H,pts=[],m={x:-999,y:-999},on=true,hero=$('#hero');
+function size(){var r=hero.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
+  pts=[];for(var i=0,n=Math.min(85,Math.round(W*H/15000));i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.45,vy:(Math.random()-.5)*.45})}
+function draw(){if(!on)return;cx.clearRect(0,0,W,H);var c='hsla('+hue+',95%,60%,';
+  for(var i=0;i<pts.length;i++){var p=pts[i];p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+    var dx=p.x-m.x,dy=p.y-m.y,dm=dx*dx+dy*dy;if(dm<30000){p.x-=dx*.012;p.y-=dy*.012;cx.strokeStyle=c+(1-dm/30000)*.6+')';cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(m.x,m.y);cx.stroke()}
+    cx.fillStyle=c+'.85)';cx.beginPath();cx.arc(p.x,p.y,1.7,0,6.3);cx.fill();
+    for(var j=i+1;j<pts.length;j++){var q=pts[j],ex=p.x-q.x,ey=p.y-q.y,d=ex*ex+ey*ey;if(d<14000){cx.strokeStyle=c+(1-d/14000)*.35+')';cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}}}
+  requestAnimationFrame(draw)}
+size();addEventListener('resize',size);
+if(!R){hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect();m.x=e.clientX-r.left;m.y=e.clientY-r.top});hero.addEventListener('pointerleave',function(){m.x=m.y=-999});
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){var v=es[0].isIntersecting;if(v&&!on){on=true;draw()}on=v}).observe(hero);draw()}
+else{on=false;draw=null}
+
+/* ---------- Razi AI ---------- */
 var CT='WhatsApp +971 58 953 0551 · razinalakath16@gmail.com · linkedin.com/in/muhammed-razi-nk';
 var KB=[
-/* ---------- about Razi ---------- */
-[['hire','contact','reach him','whatsapp','email','phone','linkedin','number','available','availability','open to','job offer','recruit'],`Razi is open to new IT & security roles in Dubai. Reach him on:\n`+CT],
-[['who is razi','about razi','tell me about','introduce','yourself','summary','who are you','about you','about him','about me','who is he'],`Muhammed Razi Nalakath is an IT Support & Security Engineer based in Dubai with 3+ years of experience in Microsoft 365 administration, IT infrastructure, network and email security and enterprise IT operations. He was a MEA(R)N-stack software developer before moving into IT support. Colleagues know him for clear communication and for fixing the cause, not only the symptom.`],
-[['experience','career','work history','companies','bold bespoke','siha','data technology','luminar','years of','worked at','where did'],`• IT Support Engineer, BOLD Bespoke Design (Dec 2025 – now)\n• IT Support Engineer, Data Technology L.L.C (Nov 2024 – Dec 2025)\n• IT Support Engineer, Siha Foods LLP (Dec 2023 – Nov 2024)\n• Software Developer, Luminar Technolab (Jun – Dec 2023)\n3+ years in total.`],
-[['microsoft 365','m365','office 365','exchange online','sharepoint','onedrive','tenant','mailbox'],`Razi administers Microsoft 365: Exchange Online, SharePoint, OneDrive, Office apps and full user lifecycle (onboarding, access control, offboarding).`],
-[['razi security','his security','fortigate','barracuda','bitdefender'],`Razi's security stack: FortiGate firewall policy and monitoring, Barracuda email gateway filtering (spam and phishing) and Bitdefender endpoint protection.`],
-[['razi network','his network','meraki','ubiquiti'],`Razi sets up, tunes and troubleshoots Cisco Meraki and Ubiquiti access points, switches, routers and repeaters.`],
-[['erp','odoo','erpnext'],`Razi supports Odoo, ERPNext and other ERP platforms: user support, maintenance and basic customization help.`],
-[['gps','fleet','vehicle tracking','geofence','mileage'],`GPS fleet tracking: live location, trip history, mileage and fuel monitoring and geofence management. See the Fleet tracking section for the animated sample.`],
-[['cctv','camera','biometric','attendance','pbx','nas','server admin','backup'],`Razi also covers CCTV, biometric and cloud attendance devices, PBX administration, and NAS/server management with backup and access control.`],
-[['web development','website','wordpress','mern','mean stack','programming','developer'],`Razi does web development, WordPress and web administration, and connects business tools together. He worked as a MEA(R)N-stack developer at Luminar Technolab before IT support.`],
-[['skills','expertise','what can he','what do you do','services','strengths','good at','tools he'],`Core skills: IT infrastructure, Microsoft 365, email and network security (FortiGate, Barracuda, Bitdefender), Meraki/Ubiquiti Wi-Fi, ERP support, NAS/servers, CCTV, biometrics, GPS tracking, PBX and web development.`],
-[['how do you handle','ticket','method','process','workflow'],`Razi's method: 1 Triage (what is broken, who is blocked), 2 Contain (limit the risk first), 3 Fix (resolve the root cause), 4 Document (so the next ticket takes minutes).`],
-[['certification','certificate','degree','education','salary','language','visa','notice period','cv','resume'],`The portfolio does not list that. Please ask Razi directly: `+CT],
-[['where is razi','location','based','dubai','country'],`Razi is based in Dubai, United Arab Emirates, and is open to new roles.`],
-/* ---------- networking ---------- */
-[['osi','7 layers','seven layers','osi model'],`The OSI model has 7 layers:\n7 Application (HTTP, DNS, SMTP)\n6 Presentation (encryption, encoding)\n5 Session (connections)\n4 Transport (TCP, UDP, ports)\n3 Network (IP, routers)\n2 Data link (MAC, switches, VLANs)\n1 Physical (cables, Wi-Fi, signals)\nMnemonic, 1 to 7: Please Do Not Throw Sausage Pizza Away.`],
-[['tcp/ip model','tcp ip model','4 layers','four layers','tcp/ip'],`The TCP/IP model has 4 layers: Application (HTTP, DNS, SMTP), Transport (TCP, UDP), Internet (IP, ICMP, routing) and Network access (Ethernet, Wi-Fi). It is the practical model the internet runs on; OSI is the teaching reference.`],
-[['tcp vs udp','udp vs tcp','tcp and udp','difference between tcp','what is tcp','what is udp','tcp','udp'],`TCP: connection-oriented, reliable, ordered, with flow control. Used for web, email, SSH, file transfer.\nUDP: connectionless, fast, no delivery guarantee. Used for DNS, VoIP, video, gaming.\nRule of thumb: need every byte correct, use TCP; need low delay, use UDP.`],
-[['handshake','syn','three-way','3-way'],`TCP 3-way handshake: client sends SYN, server replies SYN-ACK, client sends ACK. The connection then carries data and closes with FIN/ACK.`],
-[['ipv4','ipv6','ip address','what is ip','public ip','ip addressing'],`IPv4 is 32-bit (about 4.3 billion addresses), like 192.168.1.10. IPv6 is 128-bit hex, like 2001:db8::1, built to remove address shortage and NAT dependence. Addresses are public (internet-routable) or private (inside a LAN). Dual-stack runs both together.`],
-[['subnet','subnetting','cidr','subnet mask','netmask','slash notation','prefix','how many hosts'],`Hosts per subnet = 2^(32-prefix) - 2.\n/24 = 255.255.255.0 = 254 hosts\n/25 = 126 · /26 = 62 · /27 = 30\n/28 = 14 · /29 = 6 · /30 = 2 (point-to-point)\nTip: type an address like 192.168.1.0/26 and I will calculate the network, broadcast and host range.`],
-[['private ip','private range','rfc1918','apipa','169.254','loopback','127.0.0.1'],`Private ranges: 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16.\n169.254.x.x is APIPA: the device could not reach a DHCP server.\n127.0.0.1 is loopback (the device itself).`],
-[['dns','domain name','nslookup','dig','a record','mx record','cname','name resolution'],`DNS turns names into IPs. Records: A (IPv4), AAAA (IPv6), CNAME (alias), MX (mail), TXT (SPF/DKIM/verification), NS (name servers), PTR (reverse lookup).\nFlow: your device asks a recursive resolver, which asks root, TLD, then the authoritative server; answers are cached for the TTL.\nTest with nslookup or dig.`],
-[['dhcp','dora','lease','scope','rogue dhcp'],`DHCP gives devices an IP, mask, gateway and DNS automatically. The steps are DORA: Discover, Offer, Request, Acknowledge. Use reservations for printers/servers. Problems: exhausted scope, rogue DHCP servers, short leases.`],
-[['nat','pat','port forwarding','network address translation','overload'],`NAT translates private addresses to a public one. PAT (overload) lets many devices share one public IP by tracking ports. Port forwarding maps an outside port to an inside host; it exposes a service, so restrict it.`],
-[['vlan','trunk','802.1q','access port','inter-vlan','native vlan','tagging'],`A VLAN splits one switch into separate logical networks (own broadcast domain). Access ports carry one VLAN; trunk ports carry many using 802.1Q tags. Devices in different VLANs need a router or Layer 3 switch (inter-VLAN routing). Use VLANs to separate staff, guests, servers, cameras and phones.`],
-[['router vs switch','switch vs router','hub','bridge','difference between router','what is a switch','what is a router','network devices','modem'],`Hub (L1): repeats to every port, obsolete.\nSwitch (L2): learns MAC addresses and forwards only to the right port.\nRouter (L3): connects different networks using IP.\nAccess point: bridges Wi-Fi to wired LAN.\nFirewall: filters traffic between zones.\nModem: converts the ISP signal.`],
-[['layer 3 switch','l3 switch','layer 2 switch','multilayer'],`A Layer 2 switch forwards by MAC. A Layer 3 switch also routes between VLANs in hardware, so it is faster than sending that traffic to a separate router.`],
-[['mac address','arp','arp spoofing','arp -a'],`A MAC is the 48-bit hardware address of a network card. ARP maps an IP to a MAC on the local network (who has 192.168.1.1?). View the table with arp -a. ARP spoofing is a classic man-in-the-middle attack.`],
-[['routing','ospf','bgp','eigrp','rip','static route','dynamic routing','default route','routing protocol','administrative distance'],`Static routes are manual and simple. Dynamic routing learns automatically:\n• RIP: hop count, old\n• OSPF: link-state, fast, common inside companies\n• EIGRP: Cisco advanced distance-vector\n• BGP: path-vector, runs the internet between autonomous systems\nDefault route is 0.0.0.0/0. Lower administrative distance wins.`],
-[['firewall','ngfw','stateful','packet filter','default deny','next generation'],`Firewall types: packet filter, stateful (tracks connections), application/proxy and next-generation (app awareness, IPS, SSL inspection, user identity). Good practice: default deny, least privilege, segmentation, logging and regular rule review. Razi works with FortiGate.`],
-[['vpn','ipsec','ssl vpn','wireguard','site-to-site','tunnel','remote access'],`A VPN is an encrypted tunnel. Site-to-site (usually IPsec) joins offices; remote-access (SSL VPN or IPsec client) connects a user. WireGuard is a modern fast option. Full tunnel sends everything through the VPN, split tunnel only company traffic. Always add MFA.`],
-[['proxy','reverse proxy','load balancer','load balancing','round robin','health check'],`Forward proxy: clients to the internet (filtering, caching). Reverse proxy: sits in front of servers (TLS, caching, protection). Load balancer spreads traffic (round robin, least connections) and removes unhealthy servers using health checks.`],
-[['wifi standard','wi-fi 6','wifi 6','wifi 7','802.11','2.4 ghz','5 ghz','6 ghz','2.4ghz','5ghz','wi-fi 5','wireless standard','channel'],`Wi-Fi 4 = 802.11n, Wi-Fi 5 = 802.11ac (5 GHz), Wi-Fi 6 = 802.11ax (more devices, efficient), Wi-Fi 6E adds 6 GHz, Wi-Fi 7 = 802.11be.\n2.4 GHz: longest range, most interference, only channels 1/6/11 do not overlap.\n5 GHz: faster, shorter range.\n6 GHz: cleanest, shortest range.`],
-[['wpa','wpa2','wpa3','wep','wifi security','wi-fi security','802.1x','radius','guest wifi','guest network','enterprise wifi'],`Use WPA3 (SAE) if supported, otherwise WPA2-AES. Avoid WEP, WPA and TKIP. Companies should use WPA2/3-Enterprise with 802.1X and RADIUS so each user has their own login. Put guests on a separate SSID and VLAN.`],
-[['cable','cat5e','cat6','cat6a','ethernet cable','fiber','fibre','single mode','multimode','poe','sfp','100 meters','copper'],`Cat5e: 1 Gbps. Cat6: 1 Gbps (10 Gbps up to ~55 m). Cat6a: 10 Gbps to 100 m. Copper max run is 100 m.\nFiber: single-mode for long distance (km), multimode for shorter runs inside buildings.\nPoE powers devices over Ethernet: 802.3af 15 W, 802.3at 30 W, 802.3bt up to 60-90 W (APs, cameras, phones).`],
-[['stp','spanning tree','rstp','loop','broadcast storm','portfast','bpdu'],`Spanning Tree Protocol prevents Layer 2 loops by electing a root bridge and blocking redundant paths. RSTP converges faster. Use PortFast and BPDU guard on edge ports. Without STP, a loop causes a broadcast storm that can take the network down.`],
-[['lacp','link aggregation','etherchannel','port channel','bonding','802.3ad'],`Link aggregation (LACP, 802.3ad) bundles several links into one logical link for more bandwidth and redundancy. A single flow still uses one link, so one download does not get the sum.`],
-[['qos','quality of service','dscp','traffic shaping','prioritize','prioritise'],`QoS prioritizes important traffic such as voice and video. Mark packets (DSCP), place them in queues and use shaping or policing to control bandwidth. Voice wants low delay and jitter (under about 30 ms).`],
-[['snmp','netflow','sflow','syslog','monitoring','zabbix','prtg','librenms','nagios','observability'],`Monitoring: SNMP (v3 is secure) polls device health, NetFlow/sFlow shows who uses bandwidth, syslog collects logs. Tools: Zabbix, PRTG, LibreNMS, Nagios, Grafana. Watch uptime, bandwidth, errors, CPU and temperatures, with alerts.`],
-[['ping','traceroute','tracert','ipconfig','netstat','nmap','pathping','curl','commands','cli commands'],`ping: reachability and latency.\ntracert/traceroute: path and where it stops.\nipconfig /all or ip a: addressing.\nnslookup/dig: DNS.\nnetstat -ano: connections and ports.\narp -a: ARP table.\nTest-NetConnection host -Port 443 (Windows): port test.\nnmap: port scan, only on networks you are authorised to test.`],
-[['troubleshoot','no internet','troubleshooting','cannot connect','not connecting','network down','diagnose'],`Work bottom-up:\n1 Physical: cable, link light, Wi-Fi connected?\n2 IP: ipconfig (169.254 = DHCP failed)\n3 Ping the gateway (local network ok?)\n4 Ping 8.8.8.8 (internet ok?)\n5 Ping google.com (DNS ok?)\n6 Check firewall, proxy and the app itself.\nThen document the fix.`],
-[['common ports','well-known ports','port numbers','list of ports'],`22 SSH · 23 Telnet · 25 SMTP · 53 DNS · 67/68 DHCP · 80 HTTP · 110 POP3 · 123 NTP · 143 IMAP · 161 SNMP · 389 LDAP · 443 HTTPS · 445 SMB · 587 SMTP submission · 993 IMAPS · 1433 MS SQL · 3306 MySQL · 3389 RDP · 5060 SIP. Ask "port 3389" for one.`],
-[['http','https','tls','ssl','certificate','status code','404','500','503','handshake tls'],`HTTPS is HTTP over TLS: encryption, integrity and a certificate to prove the server's identity. Status codes: 2xx success, 3xx redirect, 4xx client error (401 login, 403 forbidden, 404 not found), 5xx server error (500, 502, 503).`],
-[['smtp','imap','pop3','spf','dkim','dmarc','email protocol','email security','spam','phishing'],`SMTP sends mail (25/587), IMAP syncs it (143/993), POP3 downloads it (110/995).\nSPF lists who may send for your domain, DKIM signs messages, DMARC tells receivers what to do when checks fail. Add a mail gateway (like Barracuda) and user training against phishing.`],
-[['zero trust','segmentation','microsegmentation','dmz','least privilege'],`Zero Trust: never trust, always verify; every user and device is checked each time. Segmentation limits the blast radius; a DMZ holds public-facing servers away from the internal LAN. Combine with least privilege and MFA.`],
-[['ids','ips','intrusion','idp','siem'],`IDS detects and alerts. IPS sits inline and blocks. SIEM collects logs from many systems to correlate events and raise alerts.`],
-[['sd-wan','sdwan','mpls','wan','leased line','last mile'],`WAN links sites. MPLS is a private carrier network with guaranteed paths but is costly. SD-WAN uses software to steer apps across broadband, LTE and MPLS, often cheaper with central control.`],
-[['latency','bandwidth','throughput','jitter','packet loss','mtu','speed test','bufferbloat'],`Bandwidth is capacity, throughput is what you actually get, latency is delay (ms), jitter is delay variation and packet loss is dropped packets. Typical MTU is 1500 bytes. Voice and video suffer first from jitter and loss.`],
-[['topology','star topology','mesh','bus topology','ring','tree topology'],`Star (most common: everything to a switch), Mesh (every node linked, very resilient), Bus (one shared cable, obsolete), Ring (circular path), Tree/Hybrid (combinations).`],
-[['lan','man','pan','wlan','san','network types','types of network'],`PAN: personal (Bluetooth). LAN: a building or campus. WLAN: wireless LAN. MAN: a city. WAN: countries and the internet. SAN: storage network.`],
-[['ccna','network+','learn networking','how to learn','become network engineer','certification path','career in networking','packet tracer','gns3','eve-ng'],`A solid path: CompTIA Network+ (basics), Cisco CCNA (routing, switching, IP), then security (Security+, Fortinet NSE, CCNP). Practice in Packet Tracer, GNS3 or EVE-NG and build a home lab. Master subnetting, VLANs, routing and troubleshooting first.`],
-[['cloud network','vpc','vnet','aws network','azure network','security group','nsg','direct connect','expressroute'],`Cloud networking: a VPC/VNet is your private network, split into subnets with route tables. Security groups/NSGs act as stateful firewalls. A NAT gateway gives private subnets outbound access; VPN, Direct Connect or ExpressRoute link the cloud to your office.`],
-[['attack','ddos','mitm','man in the middle','dns spoofing','ransomware','brute force','port scan','cyber','threat'],`Common attacks: phishing, DDoS, man-in-the-middle, ARP/DNS spoofing, brute force, ransomware and port scans. Defences: segmentation, patching, MFA, IPS, filtering, logging and tested backups.`],
-[['acl','access list','port security','implicit deny'],`An ACL is an ordered list of permit/deny rules checked top to bottom, ending in an implicit deny. Port security limits which MAC addresses may use a switch port.`],
-[['cloud managed','controller','unifi','dashboard','meraki vs'],`Meraki is cloud-managed (dashboard plus licenses, very simple at scale). Ubiquiti UniFi uses a controller (self-hosted or cloud) and is cost-effective. Both manage APs, switches and gateways centrally.`],
-[['ssh','rdp','telnet','ftp','sftp','ftps','smb','remote desktop'],`SSH (22) is encrypted remote command line and replaced Telnet (23, plain text). RDP (3389) is Windows remote desktop, never expose it to the internet without a VPN. FTP (21) is plain text; use SFTP (22) or FTPS. SMB (445) is Windows file sharing.`],
-[['pdu','segment','packet','frame','encapsulation','datagram'],`Encapsulation: application data becomes a segment (TCP) or datagram (UDP), then a packet (IP), then a frame (Ethernet), then bits on the wire.`],
-[['duplex','csma','collision','auto-negotiation','duplex mismatch'],`Full duplex sends and receives at once with no collisions. Half duplex (old CSMA/CD) shares the wire. A duplex mismatch between two ports causes slowness and errors; set both sides to auto or the same.`],
-[['voip','sip','rtp','ip phone','pbx basics','voice'],`VoIP uses SIP (5060/5061) for call setup and RTP for the audio. It needs QoS, low jitter and a separate voice VLAN. A PBX routes calls between extensions and outside lines.`],
-[['extender','repeater','mesh wifi','access point vs','site survey','roaming','wifi coverage','weak signal'],`Best coverage: wired access points on PoE after a site survey. Extenders repeat wirelessly and roughly halve speed. Mesh is good for homes. Tune channels, power and channel width (20/40/80 MHz) to reduce interference.`]
+ [['hire','contact','reach','whatsapp','email','phone','linkedin','number','available','availability','open to'],'Razi is open to new IT & security roles in Dubai. Reach him on '+CT+'.'],
+ [['experience','career','job','history','company','bold','siha','data technology','luminar','years','worked'],'Current: IT Support Engineer at BOLD Bespoke Design (Dec 2025 – now).\nBefore: IT Support Engineer at Data Technology L.L.C (Nov 2024 – Dec 2025) and Siha Foods LLP (Dec 2023 – Nov 2024).\nStarted as a Software Developer at Luminar Technolab (Jun – Dec 2023). 3+ years in total.'],
+ [['microsoft','365','m365','office','exchange','sharepoint','onedrive','tenant','mailbox'],'Razi administers Microsoft 365 tenants: Exchange Online, SharePoint, OneDrive, Office apps and full user lifecycle (onboarding, access, offboarding).'],
+ [['security','firewall','fortigate','barracuda','bitdefender','endpoint','antivirus','protect'],'Security stack: FortiGate firewall policy and monitoring, Barracuda email gateway filtering (spam and phishing), and Bitdefender endpoint protection.'],
+ [['network','wifi','wi-fi','meraki','ubiquiti','switch','router','access point','repeater'],'Networking: Cisco Meraki and Ubiquiti access points, switches, routers and repeaters, from setup and tuning to troubleshooting.'],
+ [['erp','odoo','erpnext'],'ERP support for Odoo, ERPNext and other platforms: user support, maintenance and basic customization help.'],
+ [['gps','fleet','vehicle','tracking','geofence','fuel','mileage'],'GPS fleet tracking: live location, trip history, mileage and fuel monitoring and geofence management. See the Fleet tracking section for the animated sample.'],
+ [['cctv','camera','biometric','attendance','pbx','telephone','nas','server','backup'],'Also covers CCTV, biometric and cloud attendance devices, PBX administration, and NAS/server management with backup and access control.'],
+ [['web','website','wordpress','developer','development','code','mern','mean','stack','programming'],'Razi does web development, WordPress and web administration, and connects business tools together. He was a MEA(R)N-stack developer before moving into IT support.'],
+ [['skill','expertise','stack','tools','good at','do you do','what can','services'],'Core: IT infrastructure, Microsoft 365, email and network security (FortiGate, Barracuda, Bitdefender), Meraki/Ubiquiti Wi-Fi, ERP support, NAS/servers, CCTV, biometrics, GPS tracking, PBX and web development.'],
+ [['who','about','introduce','yourself','razi','summary','where','dubai','based'],'Muhammed Razi Nalakath is an IT Support & Security Engineer based in Dubai with 3+ years in M365 administration, infrastructure, network and email security and enterprise IT operations. Colleagues know him for clear communication and fixing the cause, not only the symptom.']
 ];
 var TRI=[
- [/wi-?fi|internet|network|connection|lan\b|slow/,`Triage: one user or everyone? Test wired vs Wi-Fi and note which access point or switch port is involved.\nContain: move affected users to a healthy AP or port; look for a looping or overloaded device.\nFix: check AP/switch/firewall logs, channel and signal, DHCP and DNS; replace or retune the culprit.\nDocument: record cause, change and a monitoring tip.`],
- [/mail|outlook|spam|phish|inbox|exchange/,`Triage: sending, receiving or phishing? Check message trace and gateway logs.\nContain: block the sender, quarantine the message, reset the password and sign out sessions if a user clicked.\nFix: tune gateway/M365 rules, SPF/DKIM/DMARC and mailbox settings.\nDocument: note the indicators and add a rule so it never repeats.`],
- [/password|account|locked|login|log in|sign in|mfa|access/,`Triage: confirm identity and what is blocked.\nContain: lock the account if compromise is suspected.\nFix: reset the password, re-register MFA, review sign-in logs and group permissions.\nDocument: log the cause and any policy gap.`],
- [/printer|print|scan/,`Triage: one user or all? Check queue and device status.\nContain: clear the stuck queue and route jobs to another printer.\nFix: reinstall the driver, check the port/IP and firmware.\nDocument: note the fix and the printer IP.`],
- [/laptop|pc\b|computer|windows|virus|malware|boot|freez/,`Triage: when did it start and what changed?\nContain: disconnect from the network if malware is possible.\nFix: scan with Bitdefender, update or reinstall the OS, replace failing hardware.\nDocument: record the root cause and prevention steps.`],
- [/file|nas|backup|share|drive|folder|permission/,`Triage: which files or share, and since when?\nContain: stop writes to the affected share; confirm the last good backup.\nFix: restore from backup, repair permissions and check disk health.\nDocument: record the restore point and a backup test schedule.`]
+ [/wi-?fi|internet|network|connection|lan|slow/,'Triage: one user or everyone? Test wired vs Wi-Fi and note which access point or switch port is involved.\nContain: move affected users to a healthy AP or port; check for a looping or overloaded device.\nFix: check AP/switch/firewall logs, channel and signal, DHCP and DNS; replace or retune the culprit.\nDocument: record cause, change and a monitoring tip.'],
+ [/mail|outlook|spam|phish|inbox|exchange/,'Triage: sending, receiving or phishing? Check message trace and gateway logs.\nContain: block the sender, quarantine the message, reset the password and sign out sessions if a user clicked.\nFix: tune Barracuda/M365 rules, SPF/DKIM/DMARC and mailbox settings.\nDocument: note the indicators and add a rule so it never repeats.'],
+ [/password|account|locked|login|log in|sign in|mfa|access/,'Triage: confirm identity and what is blocked.\nContain: lock the account if compromise is suspected.\nFix: reset the password, re-register MFA, review sign-in logs and group permissions.\nDocument: log the cause and any policy gap.'],
+ [/printer|print|scan/,'Triage: one user or all? Check queue and device status.\nContain: clear the stuck queue and route jobs to another printer.\nFix: reinstall the driver, check the port/IP and firmware.\nDocument: note the fix and the printer IP.'],
+ [/laptop|pc|computer|windows|virus|malware|boot|freez/,'Triage: when did it start and what changed?\nContain: disconnect from the network if malware is possible.\nFix: scan with Bitdefender, update or reinstall the OS, replace failing hardware.\nDocument: record the root cause and prevention steps.'],
+ [/file|nas|backup|share|drive|folder|permission/,'Triage: which files or share, and since when?\nContain: stop writes to the affected share; confirm the last good backup.\nFix: restore from backup, repair permissions and check disk health.\nDocument: record the restore point and a backup test schedule.']
 ];
-var PROB=/not working|slow|down\b|can'?t|cannot|error|issue|problem|broken|locked|fail|stuck|won'?t|help me|keeps|drops|disconnect/;
-var PORTS={20:'FTP data',21:'FTP',22:'SSH / SFTP',23:'Telnet (insecure)',25:'SMTP',53:'DNS',67:'DHCP server',68:'DHCP client',80:'HTTP',110:'POP3',123:'NTP',143:'IMAP',161:'SNMP',389:'LDAP',443:'HTTPS',445:'SMB',514:'Syslog',587:'SMTP submission',636:'LDAPS',993:'IMAPS',995:'POP3S',1433:'Microsoft SQL Server',3306:'MySQL',3389:'RDP (Remote Desktop)',5060:'SIP',5432:'PostgreSQL',8080:'HTTP alternate / proxy'};
-var FALL=`I don't have a built-in answer for that yet. I cover Razi's experience and skills plus core networking: OSI/TCP-IP, TCP vs UDP, subnetting, DNS, DHCP, NAT, VLANs, routing, firewalls, VPN, Wi-Fi, cabling, monitoring, security and troubleshooting. Try one of those, a subnet like 192.168.1.0/26, or a port like "port 443".\nFor anything else, contact Razi: `+CT;
-function ip2n(a){var p=a.split('.').map(Number);if(p.length!==4||p.some(function(n){return !(n>=0&&n<=255)}))return null;return p[0]*16777216+p[1]*65536+p[2]*256+p[3]}
-function n2ip(n){n=n>>>0;return [n>>>24,(n>>>16)&255,(n>>>8)&255,n&255].join('.')}
-function calc(ip,len){var n=ip2n(ip);if(n===null||len<0||len>32)return null;
-  var mask=len===0?0:(0xFFFFFFFF<<(32-len))>>>0,net=(n&mask)>>>0,wc=(~mask)>>>0,bc=(net|wc)>>>0,hosts=len>=31?(len===32?1:2):Math.pow(2,32-len)-2;
-  return 'Network: '+n2ip(net)+'/'+len+'\nSubnet mask: '+n2ip(mask)+'\nWildcard: '+n2ip(wc)+'\nBroadcast: '+n2ip(bc)+'\nUsable hosts: '+hosts+(len<31?'\nHost range: '+n2ip(net+1)+' - '+n2ip(bc-1):'')}
-function esc(k){return k.replace(/[.*+?^${}()|[\]\\\/]/g,'\\$&')}
-KB.forEach(function(e){e[2]=e[0].map(function(k){return k.length<=4?new RegExp('(^|[^a-z0-9])'+esc(k)+'([^a-z0-9]|$)'):null})});
-function answer(q){var s=q.toLowerCase().trim(),m;
-  if(/^(hi|hello|hey|salam|assalam|good (morning|evening|afternoon))\b/.test(s))return `Hi! I'm Razi's AI assistant. Ask me about Razi, or any networking question: OSI, subnetting, VLANs, DNS, firewalls, Wi-Fi... You can also describe an IT problem and I'll triage it.`;
-  if(/^(thanks|thank you|thx|ok thanks)/.test(s))return 'You are welcome! Ask me anything else about networking or Razi.';
-  if(m=s.match(/(\d{1,3}(?:\.\d{1,3}){3})\s*\/\s*(\d{1,2})\b/)){var r=calc(m[1],+m[2]);if(r)return r}
-  if(m=s.match(/(?:^|\s)\/(\d{1,2})\b/)){if(/host|subnet|mask|cidr|usable|ip/.test(s)){var L=+m[1];if(L>=0&&L<=32){var h=L>=31?(L===32?1:2):Math.pow(2,32-L)-2;return '/'+L+' = mask '+n2ip(L===0?0:(0xFFFFFFFF<<(32-L))>>>0)+' with '+h+' usable hosts.'}}}
-  if(m=s.match(/port\s*(?:number\s*)?(\d{1,5})\b|\b(\d{2,5})\s*port\b/)){var pn=m[1]||m[2];return PORTS[pn]?'Port '+pn+': '+PORTS[pn]+'.':'Port '+pn+' is not in my common-ports list. It may be a custom or ephemeral port. Ask "common ports" for the list.'}
+var PROB=/not working|slow|down|can'?t|cannot|error|issue|problem|broken|locked|fail|spam|phish|hack|virus|stuck|won'?t|help/;
+var FALL='I can talk about Razi\'s experience, skills, security and network work, GPS fleet tracking, or hiring him. You can also describe an IT problem and I will triage it. For anything else, reach him directly: '+CT+'.';
+function answer(q){var s=q.toLowerCase();
+  if(/^(hi|hello|hey|salam|good (morning|evening))\b/.test(s))return 'Hi! I\'m Razi\'s AI assistant. Ask about his experience and skills, or describe an IT problem and I\'ll triage it the way he would.';
   if(PROB.test(s))for(var i=0;i<TRI.length;i++)if(TRI[i][0].test(s))return TRI[i][1];
-  var best=0,out=FALL;
-  KB.forEach(function(e){var sc=0;e[0].forEach(function(k,j){var hit=e[2][j]?e[2][j].test(s):s.indexOf(k)>-1;if(hit)sc+=k.length});if(sc>best){best=sc;out=e[1]}});
-  return out}
+  var best=0,out=FALL;KB.forEach(function(k){var n=0;k[0].forEach(function(w){if(s.indexOf(w)>-1)n++});if(n>best){best=n;out=k[1]}});return out}
 var log=$('#aiLog'),inp=$('#aiIn'),panel=$('#ai'),btn=$('#aiBtn'),busy=false;
 function add(t,c){var d=document.createElement('div');d.className='ai-m '+c;d.textContent=t;log.appendChild(d);log.scrollTop=log.scrollHeight;return d}
-function stream(el,t){var i=0;el.classList.remove('dots');el.textContent='';(function s(){i+=3;el.textContent=t.slice(0,i);log.scrollTop=log.scrollHeight;if(i<t.length)setTimeout(s,R?0:12);else busy=false})()}
-function ask(q){q=q.trim();if(!q||busy)return;busy=true;add(q,'me');inp.value='';var b=add('','bot dots'),ep=window.RAZI_AI_ENDPOINT;
-  var local=function(){setTimeout(function(){stream(b,answer(q))},R?0:500)};
+function stream(el,t){var i=0;el.classList.remove('dots');el.textContent='';(function s(){i+=2;el.textContent=t.slice(0,i);log.scrollTop=log.scrollHeight;if(i<t.length)setTimeout(s,R?0:14);else busy=false})()}
+function ask(q){q=q.trim();if(!q||busy)return;busy=true;add(q,'me');inp.value='';var b=add('','bot dots');
+  var ep=window.RAZI_AI_ENDPOINT;
+  var local=function(){setTimeout(function(){stream(b,answer(q))},R?0:550)};
   if(ep){fetch(ep,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({q:q})}).then(function(r){return r.json()}).then(function(j){stream(b,j.answer||answer(q))},local)}else local()}
-function open(v){panel.classList.toggle('open',v);btn.setAttribute('aria-expanded',v);if(v){if(!log.children.length)add(`Hi, I'm Razi's AI assistant. Ask me about Razi, or any networking question (OSI, subnetting, VLAN, DNS, firewall, Wi-Fi...). Try typing 192.168.1.0/26 or "port 443".`,'bot');inp.focus()}}
+function open(v){panel.classList.toggle('open',v);btn.setAttribute('aria-expanded',v);if(v){if(!log.children.length){add('Hi, I\'m Razi\'s AI assistant. Ask about his work, or describe an IT problem (for example "Outlook is not receiving mail") and I\'ll triage it.','bot')}inp.focus()}}
 btn.addEventListener('click',function(){open(!panel.classList.contains('open'))});
 $('#aiX').addEventListener('click',function(){open(false)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')open(false)});
 $('#aiGo').addEventListener('click',function(){ask(inp.value)});
 inp.addEventListener('keydown',function(e){if(e.key==='Enter')ask(inp.value)});
-var ch=$('#aiChips');['Who is Razi?','OSI model','Subnet 192.168.1.0/26','VLAN vs subnet','TCP vs UDP','What is DNS?','Wi-Fi is slow','Firewall types','VPN types','Hire Razi'].forEach(function(t){var b=document.createElement('button');b.type='button';b.textContent=t;b.addEventListener('click',function(){open(true);ask(t==='VLAN vs subnet'?'what is a vlan':t)});ch.appendChild(b)});
-[].forEach.call(document.querySelectorAll('.ai-open'),function(a){a.addEventListener('click',function(){open(true)})});
+var ch=$('#aiChips');['Who is Razi?','Security skills','Experience','Wi-Fi is slow','Hire Razi'].forEach(function(t){var b=document.createElement('button');b.type='button';b.textContent=t;b.addEventListener('click',function(){open(true);ask(t)});ch.appendChild(b)});
+$$('.ai-open').forEach(function(a){a.addEventListener('click',function(){open(true)})});
 })();
 </script>
 
-<script>
-(function(){var bp=document.getElementById('bp'),b0=performance.now();(function c(n){var v=Math.min(100,Math.round((n-b0)/15));if(bp)bp.textContent=v;if(v<100)requestAnimationFrame(c)})(b0)})();
-</script>
 </body>
 </html>
